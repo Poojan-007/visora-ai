@@ -1,6 +1,6 @@
 """CLIP embedder: turns images and text into vectors in ONE shared space.
 
-Why this matters (Module 4 / RAG): retrieval works by comparing vectors. CLIP was
+Why this matters (Module 2 / RAG): retrieval works by comparing vectors. CLIP was
 trained on image-caption pairs so that a photo of a black T-shirt and the text
 "black T-shirt" land close together. That lets us compare image<->image,
 text<->text, AND text<->image with plain cosine similarity.

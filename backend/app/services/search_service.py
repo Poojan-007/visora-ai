@@ -5,7 +5,7 @@
         v
     Approach 1 (direct):  CLIP image & text vectors, weighted  -> product_images collection
     Approach 2 (caption): Gemini caption (+ text) -> BGE vector -> product_texts collection
-        |  Module 4: ChromaDB nearest-neighbour search WITH metadata filters
+        |  Module 2: ChromaDB nearest-neighbour search WITH metadata filters
         v
     products ranked by cosine similarity  ->  optional grounded LLM explanations
 """

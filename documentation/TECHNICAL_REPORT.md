@@ -1,7 +1,7 @@
 # Visora AI — Technical report
 
 > **See it. Search it. Find it.**
-> · Intermediate AI Project · **Module 1: LLM Fundamentals + Module 2: RAG**
+> Intermediate AI Project · **Module 1: LLM Fundamentals + Module 2: RAG**
 
 Visora AI is an AI-powered shopping search engine. Shoppers find fashion products by **uploading a photo**, **typing a description**, or **both**: for example, "find something like this jacket, but under ₹3,000". The core is a multimodal retrieval system built from CLIP embeddings and a ChromaDB vector database. Gemini handles the LLM work: understanding queries, captioning images and explaining results.
 
@@ -13,7 +13,7 @@ Visora AI is an AI-powered shopping search engine. Shoppers find fashion product
 3. [System architecture](#3-system-architecture)
 4. [Technology stack](#4-technology-stack)
 5. [Module 1: LLM fundamentals used](#5-module-1-llm-fundamentals-used)
-6. [Module 4: RAG architecture](#6-module-4-rag-architecture)
+6. [Module 2: RAG architecture](#6-module-2-rag-architecture)
 7. [The two search approaches](#7-the-two-search-approaches)
 8. [Evaluation: Recall@10](#8-evaluation-recall10)
 9. [Dataset](#9-dataset)
@@ -87,7 +87,7 @@ flowchart LR
         EXP[Grounded explanations]
     end
 
-    subgraph M4[Module 4 · RAG retrieval]
+    subgraph M2[Module 2 · RAG retrieval]
         CLIP[CLIP ViT-B/32<br/>image + text encoder]
         BGE[BGE-small<br/>text encoder]
         VDB[(ChromaDB<br/>product_images · product_texts)]
@@ -162,7 +162,7 @@ All prompts are in `backend/app/services/llm_service.py`.
 4. **Grounded generation.** Explanations get only the retrieved products' metadata and are told never to invent attributes.
 5. **Operational concerns.** Thinking is set to minimal, because these are simple tasks and thinking added more than 25 seconds of latency. There's a timeout, retries on 503/429 and a model fallback chain. Everything degrades gracefully when no API key is set.
 
-## 6. Module 4: RAG architecture
+## 6. Module 2: RAG architecture
 
 Visora uses the **retrieval** half of RAG: instead of retrieving documents for an LLM to read, it retrieves products for the shopper, and the LLM adds query understanding before retrieval and explanations after.
 
