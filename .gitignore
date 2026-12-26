@@ -7,7 +7,6 @@ __pycache__/
 # Secrets (never commit real keys)
 .env
 .env.*
-!.env.example
 *.pem
 .hf_token
 kaggle.json

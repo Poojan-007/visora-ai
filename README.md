@@ -131,7 +131,8 @@ You need macOS or Linux, [`uv`](https://docs.astral.sh/uv/), and a free Gemini A
 # 1. Install (Python 3.12; Node.js is included)
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r backend/requirements.txt
-cp .env.example .env          # then put your Gemini key in .env
+# create a file named .env with your own values:
+printf 'GEMINI_API_KEY=your-key-here\nADMIN_TOKEN=any-long-random-secret\n' > .env
 
 # 2. Build the product catalogue and the test queries
 cd backend
@@ -151,6 +152,8 @@ PATH="../.venv/bin:$PATH" npm run dev
 ```
 
 Open **http://localhost:5180**. The developer and evaluation pages are at **http://localhost:5180/#lab**.
+
+All other settings (models, limits, ports) have sensible defaults in `backend/app/config.py`. Any of them can be overridden in `.env`, e.g. `LLM_DAILY_LIMIT=450`.
 
 Optional: for sharp photos and real prices, download the full Kaggle dataset first. See the [technical report](documentation/TECHNICAL_REPORT.md#9-dataset).
 

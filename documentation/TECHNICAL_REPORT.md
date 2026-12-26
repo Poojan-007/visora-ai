@@ -300,8 +300,9 @@ Prices are historical Myntra listings (about 2011–2017). They're useful for se
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r backend/requirements.txt
 
-# 2. Configuration: copy the template, then put your key in .env
-cp .env.example .env
+# 2. Configuration: create .env with your Gemini key and an admin secret
+printf 'GEMINI_API_KEY=your-key-here\nADMIN_TOKEN=any-long-random-secret\n' > .env
+#    every other setting has a default in backend/app/config.py and can be overridden in .env
 
 # 3. Build the catalogue
 cd backend
@@ -374,7 +375,6 @@ visora-ai/
 ├── datasets/images/             # product images (generated, git-ignored)
 ├── evaluation/                  # queries.json, query_images/, results.json, review.html
 ├── documentation/
-├── .env.example
 └── README.md
 ```
 
