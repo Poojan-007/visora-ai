@@ -2,7 +2,7 @@
 
 **See it. Search it. Find it.** Find fashion from a photo, a camera scan, or everyday words.
 
-> Course project 07, Visual Product Search: Module 1 (LLM fundamentals) + Module 4 (RAG / retrieval).
+> Visual Product Search: Module 1 (LLM fundamentals) + Module 2 (RAG / retrieval).
 > Full details: [documentation/TECHNICAL_REPORT.md](documentation/TECHNICAL_REPORT.md)
 
 ---
