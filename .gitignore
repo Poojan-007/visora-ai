@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets (never commit real keys)
+.env
+.env.*
+!.env.example
+*.pem
+.hf_token
+kaggle.json
+
+# Data & generated artifacts (large, re-creatable)
+datasets/raw/
+datasets/images/
+backend/data/
+chroma_db/
+
+# Frontend
+node_modules/
+dist/
+
+# Logs, coverage, editor folders
+*.log
+coverage/
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# OS
+.DS_Store

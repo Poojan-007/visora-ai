@@ -1,0 +1,2518 @@
+[
+  {
+    "id": "img-01",
+    "type": "image",
+    "image": "query_images/q01_50737.jpg",
+    "source_product_id": 50737,
+    "source_name": "Red Chief Men Mushroom Brown Shoes",
+    "label": "Men / Mushroom Brown / Casual Shoes",
+    "group": {
+      "category": "Casual Shoes",
+      "colour": "Mushroom Brown",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      50738,
+      50751,
+      57531
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-01",
+    "type": "text",
+    "text": "men's mushroom brown casual shoes",
+    "label": "Men / Mushroom Brown / Casual Shoes",
+    "group": {
+      "category": "Casual Shoes",
+      "colour": "Mushroom Brown",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      50738,
+      50751,
+      57531
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-02",
+    "type": "image",
+    "image": "query_images/q02_48486.jpg",
+    "source_product_id": 48486,
+    "source_name": "French Connection Women Green Dress",
+    "label": "Women / Green / Dresses",
+    "group": {
+      "category": "Dresses",
+      "colour": "Green",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      12830,
+      18897,
+      39723,
+      43627,
+      57819,
+      58002
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-02",
+    "type": "text",
+    "text": "women's green dress",
+    "label": "Women / Green / Dresses",
+    "group": {
+      "category": "Dresses",
+      "colour": "Green",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      12830,
+      18897,
+      39723,
+      43627,
+      57819,
+      58002
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-03",
+    "type": "image",
+    "image": "query_images/q03_45575.jpg",
+    "source_product_id": 45575,
+    "source_name": "Arrow Men Tan Formal Shoes",
+    "label": "Men / Tan / Formal Shoes",
+    "group": {
+      "category": "Formal Shoes",
+      "colour": "Tan",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      7874,
+      11889,
+      11891,
+      13124,
+      16170,
+      33352,
+      45599,
+      57533
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-03",
+    "type": "text",
+    "text": "men's tan formal shoes",
+    "label": "Men / Tan / Formal Shoes",
+    "group": {
+      "category": "Formal Shoes",
+      "colour": "Tan",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      7874,
+      11889,
+      11891,
+      13124,
+      16170,
+      33352,
+      45599,
+      57533
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-04",
+    "type": "image",
+    "image": "query_images/q04_59124.jpg",
+    "source_product_id": 59124,
+    "source_name": "Just Natural Men Olive Jacket",
+    "label": "Men / Olive / Jackets",
+    "group": {
+      "category": "Jackets",
+      "colour": "Olive",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      18201,
+      19860,
+      27525,
+      59116,
+      59120,
+      59128
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-04",
+    "type": "text",
+    "text": "men's olive jacket",
+    "label": "Men / Olive / Jackets",
+    "group": {
+      "category": "Jackets",
+      "colour": "Olive",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      18201,
+      19860,
+      27525,
+      59116,
+      59120,
+      59128
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-05",
+    "type": "image",
+    "image": "query_images/q05_37201.jpg",
+    "source_product_id": 37201,
+    "source_name": "United Colors of Benetton Girls Washed Blue Jeans",
+    "label": "Girls / Blue / Jeans",
+    "group": {
+      "category": "Jeans",
+      "colour": "Blue",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      33147,
+      37209,
+      38930,
+      38931
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-05",
+    "type": "text",
+    "text": "girls' blue jeans",
+    "label": "Girls / Blue / Jeans",
+    "group": {
+      "category": "Jeans",
+      "colour": "Blue",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      33147,
+      37209,
+      38930,
+      38931
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-06",
+    "type": "image",
+    "image": "query_images/q06_43581.jpg",
+    "source_product_id": 43581,
+    "source_name": "Gini and Jony Boys White Shirt",
+    "label": "Boys / White / Shirts",
+    "group": {
+      "category": "Shirts",
+      "colour": "White",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      34046,
+      34049,
+      40130,
+      40934,
+      41304
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-06",
+    "type": "text",
+    "text": "boys' white shirt",
+    "label": "Boys / White / Shirts",
+    "group": {
+      "category": "Shirts",
+      "colour": "White",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      34046,
+      34049,
+      40130,
+      40934,
+      41304
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-07",
+    "type": "image",
+    "image": "query_images/q07_33264.jpg",
+    "source_product_id": 33264,
+    "source_name": "Gini and Jony Boys Beige Shorts",
+    "label": "Boys / Beige / Shorts",
+    "group": {
+      "category": "Shorts",
+      "colour": "Beige",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      39319,
+      39749,
+      39750
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-07",
+    "type": "text",
+    "text": "boys' beige shorts",
+    "label": "Boys / Beige / Shorts",
+    "group": {
+      "category": "Shorts",
+      "colour": "Beige",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      39319,
+      39749,
+      39750
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-08",
+    "type": "image",
+    "image": "query_images/q08_5382.jpg",
+    "source_product_id": 5382,
+    "source_name": "Quechua Arpenaz  300",
+    "label": "Men / Brown / Sports Shoes",
+    "group": {
+      "category": "Sports Shoes",
+      "colour": "Brown",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      1802,
+      6634,
+      10035,
+      22731,
+      35930,
+      44404,
+      44406
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-08",
+    "type": "text",
+    "text": "men's brown sports shoes",
+    "label": "Men / Brown / Sports Shoes",
+    "group": {
+      "category": "Sports Shoes",
+      "colour": "Brown",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      1802,
+      6634,
+      10035,
+      22731,
+      35930,
+      44404,
+      44406
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-09",
+    "type": "image",
+    "image": "query_images/q09_17516.jpg",
+    "source_product_id": 17516,
+    "source_name": "Jealous 21 Women Solid Magenta Sweater",
+    "label": "Women / Magenta / Sweaters",
+    "group": {
+      "category": "Sweaters",
+      "colour": "Magenta",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      18729,
+      20301,
+      20305
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-09",
+    "type": "text",
+    "text": "women's magenta sweater",
+    "label": "Women / Magenta / Sweaters",
+    "group": {
+      "category": "Sweaters",
+      "colour": "Magenta",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      18729,
+      20301,
+      20305
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-10",
+    "type": "image",
+    "image": "query_images/q10_15371.jpg",
+    "source_product_id": 15371,
+    "source_name": "Urban Yoga Women Solid Purple Sweatshirts",
+    "label": "Women / Purple / Sweatshirts",
+    "group": {
+      "category": "Sweatshirts",
+      "colour": "Purple",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      15026,
+      15029,
+      15623,
+      19640,
+      19682,
+      20209
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-10",
+    "type": "text",
+    "text": "women's purple sweatshirt",
+    "label": "Women / Purple / Sweatshirts",
+    "group": {
+      "category": "Sweatshirts",
+      "colour": "Purple",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      15026,
+      15029,
+      15623,
+      19640,
+      19682,
+      20209
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-11",
+    "type": "image",
+    "image": "query_images/q11_34157.jpg",
+    "source_product_id": 34157,
+    "source_name": "Gini and Jony Girls Peach Top",
+    "label": "Girls / Peach / Tops",
+    "group": {
+      "category": "Tops",
+      "colour": "Peach",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      31125,
+      31172,
+      39836,
+      43577
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-11",
+    "type": "text",
+    "text": "girls' peach top",
+    "label": "Girls / Peach / Tops",
+    "group": {
+      "category": "Tops",
+      "colour": "Peach",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      31125,
+      31172,
+      39836,
+      43577
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-12",
+    "type": "image",
+    "image": "query_images/q12_1604.jpg",
+    "source_product_id": 1604,
+    "source_name": "Reebok Track Pants Women Blue",
+    "label": "Women / Blue / Track Pants",
+    "group": {
+      "category": "Track Pants",
+      "colour": "Blue",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      3908,
+      7178,
+      9076,
+      11126,
+      24329
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-12",
+    "type": "text",
+    "text": "women's blue track pants",
+    "label": "Women / Blue / Track Pants",
+    "group": {
+      "category": "Track Pants",
+      "colour": "Blue",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      3908,
+      7178,
+      9076,
+      11126,
+      24329
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-13",
+    "type": "image",
+    "image": "query_images/q13_48498.jpg",
+    "source_product_id": 48498,
+    "source_name": "French Connection Women Black Trousers",
+    "label": "Women / Grey / Trousers",
+    "group": {
+      "category": "Trousers",
+      "colour": "Grey",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      27904,
+      27913,
+      27918,
+      32407,
+      34503
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-13",
+    "type": "text",
+    "text": "women's grey trousers",
+    "label": "Women / Grey / Trousers",
+    "group": {
+      "category": "Trousers",
+      "colour": "Grey",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      27904,
+      27913,
+      27918,
+      32407,
+      34503
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-14",
+    "type": "image",
+    "image": "query_images/q14_41752.jpg",
+    "source_product_id": 41752,
+    "source_name": "Doodle Boys Printed Yellow T-shirt",
+    "label": "Boys / Yellow / Tshirts",
+    "group": {
+      "category": "Tshirts",
+      "colour": "Yellow",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      15575,
+      33304,
+      35879,
+      37531,
+      37547,
+      39315,
+      40162,
+      41751,
+      41985
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-14",
+    "type": "text",
+    "text": "boys' yellow t-shirt",
+    "label": "Boys / Yellow / Tshirts",
+    "group": {
+      "category": "Tshirts",
+      "colour": "Yellow",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      15575,
+      33304,
+      35879,
+      37531,
+      37547,
+      39315,
+      40162,
+      41751,
+      41985
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-15",
+    "type": "image",
+    "image": "query_images/q15_22842.jpg",
+    "source_product_id": 22842,
+    "source_name": "Woodland Men Khaki Casual Shoes",
+    "label": "Men / Khaki / Casual Shoes",
+    "group": {
+      "category": "Casual Shoes",
+      "colour": "Khaki",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      22820,
+      22851,
+      31985,
+      39305
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-15",
+    "type": "text",
+    "text": "men's khaki casual shoes",
+    "label": "Men / Khaki / Casual Shoes",
+    "group": {
+      "category": "Casual Shoes",
+      "colour": "Khaki",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      22820,
+      22851,
+      31985,
+      39305
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-16",
+    "type": "image",
+    "image": "query_images/q16_57055.jpg",
+    "source_product_id": 57055,
+    "source_name": "Elle Women Brown Dress",
+    "label": "Women / Brown / Dresses",
+    "group": {
+      "category": "Dresses",
+      "colour": "Brown",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      25966,
+      25972,
+      38846,
+      39235,
+      51450,
+      57994,
+      57999,
+      59978
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-16",
+    "type": "text",
+    "text": "women's brown dress",
+    "label": "Women / Brown / Dresses",
+    "group": {
+      "category": "Dresses",
+      "colour": "Brown",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      25966,
+      25972,
+      38846,
+      39235,
+      51450,
+      57994,
+      57999,
+      59978
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-17",
+    "type": "image",
+    "image": "query_images/q17_19243.jpg",
+    "source_product_id": 19243,
+    "source_name": "Puma Men Padded Vest Red Jacket",
+    "label": "Men / Red / Jackets",
+    "group": {
+      "category": "Jackets",
+      "colour": "Red",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      1530,
+      6785,
+      7686,
+      7769,
+      14961,
+      15626,
+      16196,
+      17150,
+      17900,
+      18512,
+      22323,
+      28540
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-17",
+    "type": "text",
+    "text": "men's red jacket",
+    "label": "Men / Red / Jackets",
+    "group": {
+      "category": "Jackets",
+      "colour": "Red",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      1530,
+      6785,
+      7686,
+      7769,
+      14961,
+      15626,
+      16196,
+      17150,
+      17900,
+      18512,
+      22323,
+      28540
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-18",
+    "type": "image",
+    "image": "query_images/q18_28821.jpg",
+    "source_product_id": 28821,
+    "source_name": "Denizen Men Navy Blue Jeans",
+    "label": "Men / Navy Blue / Jeans",
+    "group": {
+      "category": "Jeans",
+      "colour": "Navy Blue",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      9902,
+      11334,
+      28818,
+      39379,
+      41361,
+      43421,
+      44581,
+      44582,
+      46905,
+      48385,
+      48393,
+      56849
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-18",
+    "type": "text",
+    "text": "men's navy blue jeans",
+    "label": "Men / Navy Blue / Jeans",
+    "group": {
+      "category": "Jeans",
+      "colour": "Navy Blue",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      9902,
+      11334,
+      28818,
+      39379,
+      41361,
+      43421,
+      44581,
+      44582,
+      46905,
+      48385,
+      48393,
+      56849
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-19",
+    "type": "image",
+    "image": "query_images/q19_8857.jpg",
+    "source_product_id": 8857,
+    "source_name": "Mark Taylor Men Orange Striped Shirt",
+    "label": "Men / Orange / Shirts",
+    "group": {
+      "category": "Shirts",
+      "colour": "Orange",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      9627,
+      26125,
+      37730,
+      39412,
+      51423
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-19",
+    "type": "text",
+    "text": "men's orange shirt",
+    "label": "Men / Orange / Shirts",
+    "group": {
+      "category": "Shirts",
+      "colour": "Orange",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      9627,
+      26125,
+      37730,
+      39412,
+      51423
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-20",
+    "type": "image",
+    "image": "query_images/q20_37521.jpg",
+    "source_product_id": 37521,
+    "source_name": "Madagascar3 Infant Boys Light Blue Shorts",
+    "label": "Boys / Blue / Shorts",
+    "group": {
+      "category": "Shorts",
+      "colour": "Blue",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      2691,
+      2722,
+      33144,
+      33145,
+      33259,
+      34147,
+      37199,
+      38941,
+      39745
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-20",
+    "type": "text",
+    "text": "boys' blue shorts",
+    "label": "Boys / Blue / Shorts",
+    "group": {
+      "category": "Shorts",
+      "colour": "Blue",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      2691,
+      2722,
+      33144,
+      33145,
+      33259,
+      34147,
+      37199,
+      38941,
+      39745
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-21",
+    "type": "image",
+    "image": "query_images/q21_4469.jpg",
+    "source_product_id": 4469,
+    "source_name": "Puma Men's Vibrant Navy White Silver Shoe",
+    "label": "Men / Navy Blue / Sports Shoes",
+    "group": {
+      "category": "Sports Shoes",
+      "colour": "Navy Blue",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      7603,
+      7735,
+      9274,
+      19305,
+      19864,
+      22110,
+      43335,
+      43342
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-21",
+    "type": "text",
+    "text": "men's navy blue sports shoes",
+    "label": "Men / Navy Blue / Sports Shoes",
+    "group": {
+      "category": "Sports Shoes",
+      "colour": "Navy Blue",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      7603,
+      7735,
+      9274,
+      19305,
+      19864,
+      22110,
+      43335,
+      43342
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-22",
+    "type": "image",
+    "image": "query_images/q22_19532.jpg",
+    "source_product_id": 19532,
+    "source_name": "United Colors of Benetton Men Solid Red Sweater",
+    "label": "Men / Red / Sweaters",
+    "group": {
+      "category": "Sweaters",
+      "colour": "Red",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      10572,
+      11173,
+      13097,
+      15179,
+      17200,
+      18627,
+      19958,
+      20216,
+      20219
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-22",
+    "type": "text",
+    "text": "men's red sweater",
+    "label": "Men / Red / Sweaters",
+    "group": {
+      "category": "Sweaters",
+      "colour": "Red",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      10572,
+      11173,
+      13097,
+      15179,
+      17200,
+      18627,
+      19958,
+      20216,
+      20219
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-23",
+    "type": "image",
+    "image": "query_images/q23_20211.jpg",
+    "source_product_id": 20211,
+    "source_name": "Wrangler Women Green Sweatshirt",
+    "label": "Women / Green / Sweatshirts",
+    "group": {
+      "category": "Sweatshirts",
+      "colour": "Green",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      11370,
+      11386,
+      20207,
+      23148
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-23",
+    "type": "text",
+    "text": "women's green sweatshirt",
+    "label": "Women / Green / Sweatshirts",
+    "group": {
+      "category": "Sweatshirts",
+      "colour": "Green",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      11370,
+      11386,
+      20207,
+      23148
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-24",
+    "type": "image",
+    "image": "query_images/q24_48492.jpg",
+    "source_product_id": 48492,
+    "source_name": "French Connection Women Beige Top",
+    "label": "Women / Beige / Tops",
+    "group": {
+      "category": "Tops",
+      "colour": "Beige",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      15107,
+      25891,
+      40417,
+      41763,
+      56651
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-24",
+    "type": "text",
+    "text": "women's beige top",
+    "label": "Women / Beige / Tops",
+    "group": {
+      "category": "Tops",
+      "colour": "Beige",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      15107,
+      25891,
+      40417,
+      41763,
+      56651
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-25",
+    "type": "image",
+    "image": "query_images/q25_26254.jpg",
+    "source_product_id": 26254,
+    "source_name": "Proline Men Charcoal Grey Track Pants",
+    "label": "Men / Charcoal / Track Pants",
+    "group": {
+      "category": "Track Pants",
+      "colour": "Charcoal",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      26258,
+      26315,
+      32479,
+      34203,
+      44630,
+      46745
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-25",
+    "type": "text",
+    "text": "men's charcoal track pants",
+    "label": "Men / Charcoal / Track Pants",
+    "group": {
+      "category": "Track Pants",
+      "colour": "Charcoal",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      26258,
+      26315,
+      32479,
+      34203,
+      44630,
+      46745
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-26",
+    "type": "image",
+    "image": "query_images/q26_32586.jpg",
+    "source_product_id": 32586,
+    "source_name": "ONLY Women Brown Trousers",
+    "label": "Women / Brown / Trousers",
+    "group": {
+      "category": "Trousers",
+      "colour": "Brown",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      27914,
+      27917,
+      27919,
+      27929,
+      39225,
+      44663,
+      51610,
+      57138,
+      57140
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-26",
+    "type": "text",
+    "text": "women's brown trousers",
+    "label": "Women / Brown / Trousers",
+    "group": {
+      "category": "Trousers",
+      "colour": "Brown",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      27914,
+      27917,
+      27919,
+      27929,
+      39225,
+      44663,
+      51610,
+      57138,
+      57140
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-27",
+    "type": "image",
+    "image": "query_images/q27_26940.jpg",
+    "source_product_id": 26940,
+    "source_name": "Jealous 21 Women Printed Navy Blue T-shirt",
+    "label": "Women / Navy Blue / Tshirts",
+    "group": {
+      "category": "Tshirts",
+      "colour": "Navy Blue",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      22630,
+      25544,
+      29298
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-27",
+    "type": "text",
+    "text": "women's navy blue t-shirt",
+    "label": "Women / Navy Blue / Tshirts",
+    "group": {
+      "category": "Tshirts",
+      "colour": "Navy Blue",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      22630,
+      25544,
+      29298
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-28",
+    "type": "image",
+    "image": "query_images/q28_44238.jpg",
+    "source_product_id": 44238,
+    "source_name": "Nike Women White and Red Sneakers",
+    "label": "Women / White / Casual Shoes",
+    "group": {
+      "category": "Casual Shoes",
+      "colour": "White",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      3254,
+      3467,
+      5920,
+      5939,
+      6409,
+      7728,
+      9209,
+      9387,
+      10613,
+      12702,
+      13484,
+      33765
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-28",
+    "type": "text",
+    "text": "women's white casual shoes",
+    "label": "Women / White / Casual Shoes",
+    "group": {
+      "category": "Casual Shoes",
+      "colour": "White",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      3254,
+      3467,
+      5920,
+      5939,
+      6409,
+      7728,
+      9209,
+      9387,
+      10613,
+      12702,
+      13484,
+      33765
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-29",
+    "type": "image",
+    "image": "query_images/q29_2710.jpg",
+    "source_product_id": 2710,
+    "source_name": "Disney Kids Girl's White Daisy Kidswear",
+    "label": "Girls / White / Dresses",
+    "group": {
+      "category": "Dresses",
+      "colour": "White",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      2704,
+      2708,
+      12849,
+      31126
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-29",
+    "type": "text",
+    "text": "girls' white dress",
+    "label": "Girls / White / Dresses",
+    "group": {
+      "category": "Dresses",
+      "colour": "White",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      2704,
+      2708,
+      12849,
+      31126
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-30",
+    "type": "image",
+    "image": "query_images/q30_15039.jpg",
+    "source_product_id": 15039,
+    "source_name": "ADIDAS Women Stripes Pink Jackets",
+    "label": "Women / Pink / Jackets",
+    "group": {
+      "category": "Jackets",
+      "colour": "Pink",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      6877,
+      8785,
+      12807,
+      19012,
+      20377,
+      57066
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-30",
+    "type": "text",
+    "text": "women's pink jacket",
+    "label": "Women / Pink / Jackets",
+    "group": {
+      "category": "Jackets",
+      "colour": "Pink",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      6877,
+      8785,
+      12807,
+      19012,
+      20377,
+      57066
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-31",
+    "type": "image",
+    "image": "query_images/q31_40926.jpg",
+    "source_product_id": 40926,
+    "source_name": "Gini and Jony Boys Comics Blue Jeans",
+    "label": "Boys / Blue / Jeans",
+    "group": {
+      "category": "Jeans",
+      "colour": "Blue",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      18180,
+      31164,
+      38993,
+      38995,
+      38996,
+      40924,
+      40925,
+      40927,
+      40929
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-31",
+    "type": "text",
+    "text": "boys' blue jeans",
+    "label": "Boys / Blue / Jeans",
+    "group": {
+      "category": "Jeans",
+      "colour": "Blue",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      18180,
+      31164,
+      38993,
+      38995,
+      38996,
+      40924,
+      40925,
+      40927,
+      40929
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-32",
+    "type": "image",
+    "image": "query_images/q32_24527.jpg",
+    "source_product_id": 24527,
+    "source_name": "Mother Earth Men Olive Shirt",
+    "label": "Men / Olive / Shirts",
+    "group": {
+      "category": "Shirts",
+      "colour": "Olive",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      14522,
+      27550,
+      29795,
+      32499
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-32",
+    "type": "text",
+    "text": "men's olive shirt",
+    "label": "Men / Olive / Shirts",
+    "group": {
+      "category": "Shirts",
+      "colour": "Olive",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      14522,
+      27550,
+      29795,
+      32499
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-33",
+    "type": "image",
+    "image": "query_images/q33_33494.jpg",
+    "source_product_id": 33494,
+    "source_name": "Doodle Kids Boy  Brown Shorts",
+    "label": "Men / Brown / Shorts",
+    "group": {
+      "category": "Shorts",
+      "colour": "Brown",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      7902,
+      27214,
+      54918,
+      56821
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-33",
+    "type": "text",
+    "text": "men's brown shorts",
+    "label": "Men / Brown / Shorts",
+    "group": {
+      "category": "Shorts",
+      "colour": "Brown",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      7902,
+      27214,
+      54918,
+      56821
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-34",
+    "type": "image",
+    "image": "query_images/q34_36137.jpg",
+    "source_product_id": 36137,
+    "source_name": "Nike Women Free Run Pink Sports Shoes",
+    "label": "Women / Pink / Sports Shoes",
+    "group": {
+      "category": "Sports Shoes",
+      "colour": "Pink",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      6734,
+      26655,
+      36418
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-34",
+    "type": "text",
+    "text": "women's pink sports shoes",
+    "label": "Women / Pink / Sports Shoes",
+    "group": {
+      "category": "Sports Shoes",
+      "colour": "Pink",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      6734,
+      26655,
+      36418
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-35",
+    "type": "image",
+    "image": "query_images/q35_18725.jpg",
+    "source_product_id": 18725,
+    "source_name": "Arrow Woman Ester Purple Sweater",
+    "label": "Women / Purple / Sweaters",
+    "group": {
+      "category": "Sweaters",
+      "colour": "Purple",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      11096,
+      13520,
+      14083,
+      15035,
+      18199,
+      20224,
+      20303,
+      21135
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-35",
+    "type": "text",
+    "text": "women's purple sweater",
+    "label": "Women / Purple / Sweaters",
+    "group": {
+      "category": "Sweaters",
+      "colour": "Purple",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      11096,
+      13520,
+      14083,
+      15035,
+      18199,
+      20224,
+      20303,
+      21135
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-36",
+    "type": "image",
+    "image": "query_images/q36_22592.jpg",
+    "source_product_id": 22592,
+    "source_name": "Nike Men Red Striped Sweatshirt",
+    "label": "Men / Red / Sweatshirts",
+    "group": {
+      "category": "Sweatshirts",
+      "colour": "Red",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      18863,
+      18865,
+      19145,
+      19814,
+      20337,
+      23142,
+      24290
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-36",
+    "type": "text",
+    "text": "men's red sweatshirt",
+    "label": "Men / Red / Sweatshirts",
+    "group": {
+      "category": "Sweatshirts",
+      "colour": "Red",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      18863,
+      18865,
+      19145,
+      19814,
+      20337,
+      23142,
+      24290
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-37",
+    "type": "image",
+    "image": "query_images/q37_36754.jpg",
+    "source_product_id": 36754,
+    "source_name": "Little Miss Girls Blazing White Top",
+    "label": "Girls / White / Tops",
+    "group": {
+      "category": "Tops",
+      "colour": "White",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      2732,
+      3820,
+      23624,
+      34003,
+      34014,
+      34165,
+      35451,
+      38481,
+      39744,
+      40935,
+      40990,
+      43579
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-37",
+    "type": "text",
+    "text": "girls' white top",
+    "label": "Girls / White / Tops",
+    "group": {
+      "category": "Tops",
+      "colour": "White",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      2732,
+      3820,
+      23624,
+      34003,
+      34014,
+      34165,
+      35451,
+      38481,
+      39744,
+      40935,
+      40990,
+      43579
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-38",
+    "type": "image",
+    "image": "query_images/q38_40089.jpg",
+    "source_product_id": 40089,
+    "source_name": "ADIDAS Men White Track Pants",
+    "label": "Men / White / Track Pants",
+    "group": {
+      "category": "Track Pants",
+      "colour": "White",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      1799,
+      44913,
+      53738
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-38",
+    "type": "text",
+    "text": "men's white track pants",
+    "label": "Men / White / Track Pants",
+    "group": {
+      "category": "Track Pants",
+      "colour": "White",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      1799,
+      44913,
+      53738
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-39",
+    "type": "image",
+    "image": "query_images/q39_14694.jpg",
+    "source_product_id": 14694,
+    "source_name": "Basics Men Green Trousers",
+    "label": "Men / Green / Trousers",
+    "group": {
+      "category": "Trousers",
+      "colour": "Green",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      8835,
+      8885,
+      12216,
+      12219,
+      27621,
+      29782
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-39",
+    "type": "text",
+    "text": "men's green trousers",
+    "label": "Men / Green / Trousers",
+    "group": {
+      "category": "Trousers",
+      "colour": "Green",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      8835,
+      8885,
+      12216,
+      12219,
+      27621,
+      29782
+    ],
+    "verified": false
+  },
+  {
+    "id": "img-40",
+    "type": "image",
+    "image": "query_images/q40_26305.jpg",
+    "source_product_id": 26305,
+    "source_name": "Proline Men Pack of 3 T-Shirts",
+    "label": "Men / Cream / Tshirts",
+    "group": {
+      "category": "Tshirts",
+      "colour": "Cream",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      6195,
+      7450,
+      19448,
+      28684,
+      34235,
+      54946
+    ],
+    "verified": false
+  },
+  {
+    "id": "txt-40",
+    "type": "text",
+    "text": "men's cream t-shirt",
+    "label": "Men / Cream / Tshirts",
+    "group": {
+      "category": "Tshirts",
+      "colour": "Cream",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      6195,
+      7450,
+      19448,
+      28684,
+      34235,
+      54946
+    ],
+    "verified": false
+  },
+  {
+    "label": "Men / Mushroom Brown / Casual Shoes",
+    "group": {
+      "category": "Casual Shoes",
+      "colour": "Mushroom Brown",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      50738,
+      50751,
+      57531
+    ],
+    "verified": false,
+    "id": "nat-01",
+    "type": "natural",
+    "text": "taupe sneakers for men"
+  },
+  {
+    "label": "Women / Green / Dresses",
+    "group": {
+      "category": "Dresses",
+      "colour": "Green",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      12830,
+      18897,
+      39723,
+      43627,
+      57819,
+      58002
+    ],
+    "verified": false,
+    "id": "nat-02",
+    "type": "natural",
+    "text": "need green one-piece dress for her"
+  },
+  {
+    "label": "Men / Tan / Formal Shoes",
+    "group": {
+      "category": "Formal Shoes",
+      "colour": "Tan",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      7874,
+      11889,
+      11891,
+      13124,
+      16170,
+      33352,
+      45599,
+      57533
+    ],
+    "verified": false,
+    "id": "nat-03",
+    "type": "natural",
+    "text": "camel dress shoes for men"
+  },
+  {
+    "label": "Men / Olive / Jackets",
+    "group": {
+      "category": "Jackets",
+      "colour": "Olive",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      18201,
+      19860,
+      27525,
+      59116,
+      59120,
+      59128
+    ],
+    "verified": false,
+    "id": "nat-04",
+    "type": "natural",
+    "text": "need army green windcheater for him"
+  },
+  {
+    "label": "Girls / Blue / Jeans",
+    "group": {
+      "category": "Jeans",
+      "colour": "Blue",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      33147,
+      37209,
+      38930,
+      38931
+    ],
+    "verified": false,
+    "id": "nat-05",
+    "type": "natural",
+    "text": "blue denims for a girl"
+  },
+  {
+    "label": "Boys / White / Shirts",
+    "group": {
+      "category": "Shirts",
+      "colour": "White",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      34046,
+      34049,
+      40130,
+      40934,
+      41304
+    ],
+    "verified": false,
+    "id": "nat-06",
+    "type": "natural",
+    "text": "need white collared shirt for a boy"
+  },
+  {
+    "label": "Boys / Beige / Shorts",
+    "group": {
+      "category": "Shorts",
+      "colour": "Beige",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      39319,
+      39749,
+      39750
+    ],
+    "verified": false,
+    "id": "nat-07",
+    "type": "natural",
+    "text": "looking for a sand coloured half pants for boys"
+  },
+  {
+    "label": "Men / Brown / Sports Shoes",
+    "group": {
+      "category": "Sports Shoes",
+      "colour": "Brown",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      1802,
+      6634,
+      10035,
+      22731,
+      35930,
+      44404,
+      44406
+    ],
+    "verified": false,
+    "id": "nat-08",
+    "type": "natural",
+    "text": "brown running shoes for him"
+  },
+  {
+    "label": "Women / Magenta / Sweaters",
+    "group": {
+      "category": "Sweaters",
+      "colour": "Magenta",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      18729,
+      20301,
+      20305
+    ],
+    "verified": false,
+    "id": "nat-09",
+    "type": "natural",
+    "text": "hot pink jumper for women"
+  },
+  {
+    "label": "Women / Purple / Sweatshirts",
+    "group": {
+      "category": "Sweatshirts",
+      "colour": "Purple",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      15026,
+      15029,
+      15623,
+      19640,
+      19682,
+      20209
+    ],
+    "verified": false,
+    "id": "nat-10",
+    "type": "natural",
+    "text": "looking for a purple pullover for women"
+  },
+  {
+    "label": "Girls / Peach / Tops",
+    "group": {
+      "category": "Tops",
+      "colour": "Peach",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      31125,
+      31172,
+      39836,
+      43577
+    ],
+    "verified": false,
+    "id": "nat-11",
+    "type": "natural",
+    "text": "need light orange blouse for girls"
+  },
+  {
+    "label": "Women / Blue / Track Pants",
+    "group": {
+      "category": "Track Pants",
+      "colour": "Blue",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      3908,
+      7178,
+      9076,
+      11126,
+      24329
+    ],
+    "verified": false,
+    "id": "nat-12",
+    "type": "natural",
+    "text": "need blue trackies for her"
+  },
+  {
+    "label": "Women / Grey / Trousers",
+    "group": {
+      "category": "Trousers",
+      "colour": "Grey",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      27904,
+      27913,
+      27918,
+      32407,
+      34503
+    ],
+    "verified": false,
+    "id": "nat-13",
+    "type": "natural",
+    "text": "need grey chinos for women"
+  },
+  {
+    "label": "Boys / Yellow / Tshirts",
+    "group": {
+      "category": "Tshirts",
+      "colour": "Yellow",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      15575,
+      33304,
+      35879,
+      37531,
+      37547,
+      39315,
+      40162,
+      41751,
+      41985
+    ],
+    "verified": false,
+    "id": "nat-14",
+    "type": "natural",
+    "text": "yellow tee for boys"
+  },
+  {
+    "label": "Men / Khaki / Casual Shoes",
+    "group": {
+      "category": "Casual Shoes",
+      "colour": "Khaki",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      22820,
+      22851,
+      31985,
+      39305
+    ],
+    "verified": false,
+    "id": "nat-15",
+    "type": "natural",
+    "text": "need sand coloured everyday shoes for men"
+  },
+  {
+    "label": "Women / Brown / Dresses",
+    "group": {
+      "category": "Dresses",
+      "colour": "Brown",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      25966,
+      25972,
+      38846,
+      39235,
+      51450,
+      57994,
+      57999,
+      59978
+    ],
+    "verified": false,
+    "id": "nat-16",
+    "type": "natural",
+    "text": "looking for a brown frock for her"
+  },
+  {
+    "label": "Men / Red / Jackets",
+    "group": {
+      "category": "Jackets",
+      "colour": "Red",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      1530,
+      6785,
+      7686,
+      7769,
+      14961,
+      15626,
+      16196,
+      17150,
+      17900,
+      18512,
+      22323,
+      28540
+    ],
+    "verified": false,
+    "id": "nat-17",
+    "type": "natural",
+    "text": "need red windcheater for men"
+  },
+  {
+    "label": "Men / Navy Blue / Jeans",
+    "group": {
+      "category": "Jeans",
+      "colour": "Navy Blue",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      9902,
+      11334,
+      28818,
+      39379,
+      41361,
+      43421,
+      44581,
+      44582,
+      46905,
+      48385,
+      48393,
+      56849
+    ],
+    "verified": false,
+    "id": "nat-18",
+    "type": "natural",
+    "text": "looking for a dark blue denims for him"
+  },
+  {
+    "label": "Men / Orange / Shirts",
+    "group": {
+      "category": "Shirts",
+      "colour": "Orange",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      9627,
+      26125,
+      37730,
+      39412,
+      51423
+    ],
+    "verified": false,
+    "id": "nat-19",
+    "type": "natural",
+    "text": "looking for a orange collared shirt for him"
+  },
+  {
+    "label": "Boys / Blue / Shorts",
+    "group": {
+      "category": "Shorts",
+      "colour": "Blue",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      2691,
+      2722,
+      33144,
+      33145,
+      33259,
+      34147,
+      37199,
+      38941,
+      39745
+    ],
+    "verified": false,
+    "id": "nat-20",
+    "type": "natural",
+    "text": "need blue bermudas for a boy"
+  },
+  {
+    "label": "Men / Navy Blue / Sports Shoes",
+    "group": {
+      "category": "Sports Shoes",
+      "colour": "Navy Blue",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      7603,
+      7735,
+      9274,
+      19305,
+      19864,
+      22110,
+      43335,
+      43342
+    ],
+    "verified": false,
+    "id": "nat-21",
+    "type": "natural",
+    "text": "dark blue trainers for him"
+  },
+  {
+    "label": "Men / Red / Sweaters",
+    "group": {
+      "category": "Sweaters",
+      "colour": "Red",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      10572,
+      11173,
+      13097,
+      15179,
+      17200,
+      18627,
+      19958,
+      20216,
+      20219
+    ],
+    "verified": false,
+    "id": "nat-22",
+    "type": "natural",
+    "text": "red jumper for him"
+  },
+  {
+    "label": "Women / Green / Sweatshirts",
+    "group": {
+      "category": "Sweatshirts",
+      "colour": "Green",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      11370,
+      11386,
+      20207,
+      23148
+    ],
+    "verified": false,
+    "id": "nat-23",
+    "type": "natural",
+    "text": "looking for a green hoodie for women"
+  },
+  {
+    "label": "Women / Beige / Tops",
+    "group": {
+      "category": "Tops",
+      "colour": "Beige",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      15107,
+      25891,
+      40417,
+      41763,
+      56651
+    ],
+    "verified": false,
+    "id": "nat-24",
+    "type": "natural",
+    "text": "need sand coloured top for daily wear for women"
+  },
+  {
+    "label": "Men / Charcoal / Track Pants",
+    "group": {
+      "category": "Track Pants",
+      "colour": "Charcoal",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      26258,
+      26315,
+      32479,
+      34203,
+      44630,
+      46745
+    ],
+    "verified": false,
+    "id": "nat-25",
+    "type": "natural",
+    "text": "dark grey joggers for men"
+  },
+  {
+    "label": "Women / Brown / Trousers",
+    "group": {
+      "category": "Trousers",
+      "colour": "Brown",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      27914,
+      27917,
+      27919,
+      27929,
+      39225,
+      44663,
+      51610,
+      57138,
+      57140
+    ],
+    "verified": false,
+    "id": "nat-26",
+    "type": "natural",
+    "text": "brown pants for her"
+  },
+  {
+    "label": "Women / Navy Blue / Tshirts",
+    "group": {
+      "category": "Tshirts",
+      "colour": "Navy Blue",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      22630,
+      25544,
+      29298
+    ],
+    "verified": false,
+    "id": "nat-27",
+    "type": "natural",
+    "text": "looking for a dark blue tee for her"
+  },
+  {
+    "label": "Women / White / Casual Shoes",
+    "group": {
+      "category": "Casual Shoes",
+      "colour": "White",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      3254,
+      3467,
+      5920,
+      5939,
+      6409,
+      7728,
+      9209,
+      9387,
+      10613,
+      12702,
+      13484,
+      33765
+    ],
+    "verified": false,
+    "id": "nat-28",
+    "type": "natural",
+    "text": "white sneakers for women"
+  },
+  {
+    "label": "Girls / White / Dresses",
+    "group": {
+      "category": "Dresses",
+      "colour": "White",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      2704,
+      2708,
+      12849,
+      31126
+    ],
+    "verified": false,
+    "id": "nat-29",
+    "type": "natural",
+    "text": "looking for a white frock for a girl"
+  },
+  {
+    "label": "Women / Pink / Jackets",
+    "group": {
+      "category": "Jackets",
+      "colour": "Pink",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      6877,
+      8785,
+      12807,
+      19012,
+      20377,
+      57066
+    ],
+    "verified": false,
+    "id": "nat-30",
+    "type": "natural",
+    "text": "need pink windcheater for her"
+  },
+  {
+    "label": "Boys / Blue / Jeans",
+    "group": {
+      "category": "Jeans",
+      "colour": "Blue",
+      "gender": "Boys"
+    },
+    "relevant_ids": [
+      18180,
+      31164,
+      38993,
+      38995,
+      38996,
+      40924,
+      40925,
+      40927,
+      40929
+    ],
+    "verified": false,
+    "id": "nat-31",
+    "type": "natural",
+    "text": "need blue denims for boys"
+  },
+  {
+    "label": "Men / Olive / Shirts",
+    "group": {
+      "category": "Shirts",
+      "colour": "Olive",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      14522,
+      27550,
+      29795,
+      32499
+    ],
+    "verified": false,
+    "id": "nat-32",
+    "type": "natural",
+    "text": "looking for a army green collared shirt for him"
+  },
+  {
+    "label": "Men / Brown / Shorts",
+    "group": {
+      "category": "Shorts",
+      "colour": "Brown",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      7902,
+      27214,
+      54918,
+      56821
+    ],
+    "verified": false,
+    "id": "nat-33",
+    "type": "natural",
+    "text": "looking for a brown half pants for men"
+  },
+  {
+    "label": "Women / Pink / Sports Shoes",
+    "group": {
+      "category": "Sports Shoes",
+      "colour": "Pink",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      6734,
+      26655,
+      36418
+    ],
+    "verified": false,
+    "id": "nat-34",
+    "type": "natural",
+    "text": "pink trainers for women"
+  },
+  {
+    "label": "Women / Purple / Sweaters",
+    "group": {
+      "category": "Sweaters",
+      "colour": "Purple",
+      "gender": "Women"
+    },
+    "relevant_ids": [
+      11096,
+      13520,
+      14083,
+      15035,
+      18199,
+      20224,
+      20303,
+      21135
+    ],
+    "verified": false,
+    "id": "nat-35",
+    "type": "natural",
+    "text": "purple knitwear for women"
+  },
+  {
+    "label": "Men / Red / Sweatshirts",
+    "group": {
+      "category": "Sweatshirts",
+      "colour": "Red",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      18863,
+      18865,
+      19145,
+      19814,
+      20337,
+      23142,
+      24290
+    ],
+    "verified": false,
+    "id": "nat-36",
+    "type": "natural",
+    "text": "looking for a red hoodie for men"
+  },
+  {
+    "label": "Girls / White / Tops",
+    "group": {
+      "category": "Tops",
+      "colour": "White",
+      "gender": "Girls"
+    },
+    "relevant_ids": [
+      2732,
+      3820,
+      23624,
+      34003,
+      34014,
+      34165,
+      35451,
+      38481,
+      39744,
+      40935,
+      40990,
+      43579
+    ],
+    "verified": false,
+    "id": "nat-37",
+    "type": "natural",
+    "text": "need white blouse for girls"
+  },
+  {
+    "label": "Men / White / Track Pants",
+    "group": {
+      "category": "Track Pants",
+      "colour": "White",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      1799,
+      44913,
+      53738
+    ],
+    "verified": false,
+    "id": "nat-38",
+    "type": "natural",
+    "text": "looking for a white trackies for men"
+  },
+  {
+    "label": "Men / Green / Trousers",
+    "group": {
+      "category": "Trousers",
+      "colour": "Green",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      8835,
+      8885,
+      12216,
+      12219,
+      27621,
+      29782
+    ],
+    "verified": false,
+    "id": "nat-39",
+    "type": "natural",
+    "text": "looking for a green chinos for him"
+  },
+  {
+    "label": "Men / Cream / Tshirts",
+    "group": {
+      "category": "Tshirts",
+      "colour": "Cream",
+      "gender": "Men"
+    },
+    "relevant_ids": [
+      6195,
+      7450,
+      19448,
+      28684,
+      34235,
+      54946
+    ],
+    "verified": false,
+    "id": "nat-40",
+    "type": "natural",
+    "text": "need ivory crew neck tee for men"
+  }
+]

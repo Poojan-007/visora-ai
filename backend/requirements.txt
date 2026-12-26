@@ -1,0 +1,32 @@
+# Web API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+
+# Embeddings (CLIP) + image processing
+torch
+open_clip_torch
+sentence-transformers
+rank-bm25
+pillow
+numpy
+
+# Vector database
+chromadb
+
+# Product database
+sqlalchemy
+
+# Dataset download
+datasets
+
+# LLM (Gemini)
+google-genai
+
+# Node.js runtime for the React frontend (installed into .venv, no system install)
+nodejs-wheel
+
+# Testing
+pytest
+httpx

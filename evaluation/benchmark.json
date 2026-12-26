@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-12-26T13:58:03+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "price_per_m": [
+    0.3,
+    2.5
+  ],
+  "machine": "Apple M5, 16 GB (CLIP/BGE on MPS); server processing time, excludes network",
+  "scenarios": [
+    {
+      "scenario": "Text search, no AI (hybrid retrieval)",
+      "note": "every text search without Gemini",
+      "n": 10,
+      "median_ms": 18,
+      "p95_ms": 30,
+      "gemini_calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd_per_request": 0.0
+    },
+    {
+      "scenario": "Text search + AI query understanding",
+      "note": "default for typed searches",
+      "n": 10,
+      "median_ms": 3238,
+      "p95_ms": 5032,
+      "gemini_calls": 1,
+      "tokens_in": 394,
+      "tokens_out": 98,
+      "usd_per_request": 0.00036183
+    },
+    {
+      "scenario": "Photo / camera-scan search",
+      "note": "CLIP + colour re-rank, no Gemini",
+      "n": 10,
+      "median_ms": 17,
+      "p95_ms": 629,
+      "gemini_calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd_per_request": 0.0
+    },
+    {
+      "scenario": "AI explanations, text search (12 results)",
+      "note": "loads after results appear",
+      "n": 10,
+      "median_ms": 4884,
+      "p95_ms": 7229,
+      "gemini_calls": 1,
+      "tokens_in": 899,
+      "tokens_out": 438,
+      "usd_per_request": 0.00136411
+    },
+    {
+      "scenario": "AI explanations, photo search (caption + 12 results)",
+      "note": "loads after results appear",
+      "n": 10,
+      "median_ms": 8162,
+      "p95_ms": 13968,
+      "gemini_calls": 2,
+      "tokens_in": 2069,
+      "tokens_out": 463,
+      "usd_per_request": 0.00177804
+    },
+    {
+      "scenario": "Caption-based photo search (Lab only)",
+      "note": "Approach 2, uncached",
+      "n": 10,
+      "median_ms": 3519,
+      "p95_ms": 7366,
+      "gemini_calls": 1,
+      "tokens_in": 1148,
+      "tokens_out": 29,
+      "usd_per_request": 0.00041739999999999995
+    }
+  ],
+  "flows_usd": {
+    "Typed search (AI understanding + explanations)": 0.00172594,
+    "Photo or camera search (+ explanations)": 0.00177804
+  }
+}

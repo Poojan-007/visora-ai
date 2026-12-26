@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Theme tokens (RGB triplets) ---- */
+@layer base {
+  :root {
+    color-scheme: dark;
+    --canvas: 9 9 12;        /* near-black, like the logo background */
+    --surface: 20 20 26;
+    --surface-2: 30 30 38;
+    --ink: 244 244 246;      /* white, like the "V" */
+    --muted: 161 161 170;
+    --subtle: 113 113 122;
+    --line: 255 255 255;
+    --accent: 139 92 246;    /* violet magnifier handle */
+  }
+  .theme-light {
+    color-scheme: light;
+    --canvas: 248 250 252;
+    --surface: 255 255 255;
+    --surface-2: 241 245 249;
+    --ink: 15 23 42;
+    --muted: 71 85 105;
+    --subtle: 148 163 184;
+    --line: 15 23 42;
+  }
+  ::selection { background: rgb(var(--accent) / 0.35); }
+
+  /* Hide the browser's number spinner arrows (price inputs) */
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl bg-surface ring-1 ring-line/10; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-ink text-canvas hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent; }
+  .btn-ghost { @apply btn bg-surface text-ink ring-1 ring-line/15 hover:bg-surface2; }
+  .input { @apply w-full rounded-xl border-0 bg-surface2 px-3.5 py-2.5 text-sm text-ink ring-1 ring-line/10 placeholder:text-subtle focus:outline-none focus:ring-2 focus:ring-accent; }
+  .label { @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-muted; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full bg-accent/10 px-2.5 py-1 text-xs font-medium text-accent ring-1 ring-accent/20; }
+}
