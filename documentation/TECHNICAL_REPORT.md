@@ -1,7 +1,7 @@
 # Visora AI — Technical report
 
 > **See it. Search it. Find it.**
-> Project 07 · Intermediate AI Project · **Module 1: LLM Fundamentals + Module 4: RAG**
+> · Intermediate AI Project · **Module 1: LLM Fundamentals + Module 2: RAG**
 
 Visora AI is an AI-powered shopping search engine. Shoppers find fashion products by **uploading a photo**, **typing a description**, or **both**: for example, "find something like this jacket, but under ₹3,000". The core is a multimodal retrieval system built from CLIP embeddings and a ChromaDB vector database. Gemini handles the LLM work: understanding queries, captioning images and explaining results.
 
